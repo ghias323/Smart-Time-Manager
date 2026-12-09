@@ -1,0 +1,8 @@
+{
+  "name": "Smart Scheduled Silent Mode",
+  "description": "Intelligent scheduled silent mode Android application with overlap conflict resolution, previous sound mode restoration, and complete Kotlin Jetpack Compose project export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
